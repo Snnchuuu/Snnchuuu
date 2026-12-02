@@ -40,9 +40,9 @@
 ### 📊 GitHub Activity & Statistics
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Snnchuuu&show_icons=true&theme=tokyonight&hide_border=true&hide_rank=true&count_private=true&cache_seconds=1800" height="190" alt="Sinan's GitHub Stats" />
+  <img src="./assets/stats.svg" height="190" alt="Sinan's GitHub Stats" />
   &nbsp;&nbsp;
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Snnchuuu&layout=donut&theme=tokyonight&hide_border=true&hide=css,html&cache_seconds=1800" height="190" alt="Top Languages" />
+  <img src="./assets/langs.svg" height="190" alt="Top Languages" />
 </p>
 
 <p align="center">
