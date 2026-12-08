@@ -7,15 +7,15 @@
   <text x="25" y="34" class="title">Most Used Languages</text>
   <g transform="translate(25, 64)">
     <circle cx="5" cy="5" r="5" fill="#b07219"/>
-    <text x="16" y="9" class="lang">Java 53.27%</text>
+    <text x="16" y="9" class="lang">Java 53.29%</text>
   </g>
   <g transform="translate(25, 89)">
     <circle cx="5" cy="5" r="5" fill="#3572A5"/>
-    <text x="16" y="9" class="lang">Python 32.91%</text>
+    <text x="16" y="9" class="lang">Python 32.92%</text>
   </g>
   <g transform="translate(25, 114)">
     <circle cx="5" cy="5" r="5" fill="#44a51c"/>
-    <text x="16" y="9" class="lang">QML 7.32%</text>
+    <text x="16" y="9" class="lang">QML 7.28%</text>
   </g>
   <g transform="translate(25, 139)">
     <circle cx="5" cy="5" r="5" fill="#7355dd"/>
@@ -26,9 +26,9 @@
     <text x="16" y="9" class="lang">Jupyter Notebook 2.32%</text>
   </g>
   <circle cx="262.0" cy="114.0" r="52.0" fill="none" stroke="#24283b" stroke-width="14"/>
-  <path d="M 262.00 62.00 A 52.0 52.0 0 1 1 251.39 164.91" fill="none" stroke="#b07219" stroke-width="14"/>
-  <path d="M 251.39 164.91 A 52.0 52.0 0 0 1 222.30 80.41" fill="none" stroke="#3572A5" stroke-width="14"/>
-  <path d="M 222.30 80.41 A 52.0 52.0 0 0 1 241.33 66.29" fill="none" stroke="#44a51c" stroke-width="14"/>
-  <path d="M 241.33 66.29 A 52.0 52.0 0 0 1 254.45 62.55" fill="none" stroke="#7355dd" stroke-width="14"/>
+  <path d="M 262.00 62.00 A 52.0 52.0 0 1 1 251.33 164.89" fill="none" stroke="#b07219" stroke-width="14"/>
+  <path d="M 251.33 164.89 A 52.0 52.0 0 0 1 222.37 80.33" fill="none" stroke="#3572A5" stroke-width="14"/>
+  <path d="M 222.37 80.33 A 52.0 52.0 0 0 1 241.32 66.29" fill="none" stroke="#44a51c" stroke-width="14"/>
+  <path d="M 241.32 66.29 A 52.0 52.0 0 0 1 254.45 62.55" fill="none" stroke="#7355dd" stroke-width="14"/>
   <path d="M 254.45 62.55 A 52.0 52.0 0 0 1 262.00 62.00" fill="none" stroke="#DA5B0B" stroke-width="14"/>
 </svg>
