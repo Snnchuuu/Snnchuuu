@@ -7,28 +7,28 @@
   <text x="25" y="34" class="title">Most Used Languages</text>
   <g transform="translate(25, 64)">
     <circle cx="5" cy="5" r="5" fill="#b07219"/>
-    <text x="16" y="9" class="lang">Java 64.24%</text>
+    <text x="16" y="9" class="lang">Java 53.27%</text>
   </g>
   <g transform="translate(25, 89)">
     <circle cx="5" cy="5" r="5" fill="#3572A5"/>
-    <text x="16" y="9" class="lang">Python 26.51%</text>
+    <text x="16" y="9" class="lang">Python 32.91%</text>
   </g>
   <g transform="translate(25, 114)">
-    <circle cx="5" cy="5" r="5" fill="#7355dd"/>
-    <text x="16" y="9" class="lang">C# 5.05%</text>
+    <circle cx="5" cy="5" r="5" fill="#44a51c"/>
+    <text x="16" y="9" class="lang">QML 7.32%</text>
   </g>
   <g transform="translate(25, 139)">
-    <circle cx="5" cy="5" r="5" fill="#DA5B0B"/>
-    <text x="16" y="9" class="lang">Jupyter Notebook 2.79%</text>
+    <circle cx="5" cy="5" r="5" fill="#7355dd"/>
+    <text x="16" y="9" class="lang">C# 4.19%</text>
   </g>
   <g transform="translate(25, 164)">
-    <circle cx="5" cy="5" r="5" fill="#e16737"/>
-    <text x="16" y="9" class="lang">MATLAB 1.41%</text>
+    <circle cx="5" cy="5" r="5" fill="#DA5B0B"/>
+    <text x="16" y="9" class="lang">Jupyter Notebook 2.32%</text>
   </g>
   <circle cx="262.0" cy="114.0" r="52.0" fill="none" stroke="#24283b" stroke-width="14"/>
-  <path d="M 262.00 62.00 A 52.0 52.0 0 1 1 221.45 146.55" fill="none" stroke="#b07219" stroke-width="14"/>
-  <path d="M 221.45 146.55 A 52.0 52.0 0 0 1 233.44 70.55" fill="none" stroke="#3572A5" stroke-width="14"/>
-  <path d="M 233.44 70.55 A 52.0 52.0 0 0 1 248.42 63.80" fill="none" stroke="#7355dd" stroke-width="14"/>
-  <path d="M 248.42 63.80 A 52.0 52.0 0 0 1 257.40 62.20" fill="none" stroke="#DA5B0B" stroke-width="14"/>
-  <path d="M 257.40 62.20 A 52.0 52.0 0 0 1 262.00 62.00" fill="none" stroke="#e16737" stroke-width="14"/>
+  <path d="M 262.00 62.00 A 52.0 52.0 0 1 1 251.39 164.91" fill="none" stroke="#b07219" stroke-width="14"/>
+  <path d="M 251.39 164.91 A 52.0 52.0 0 0 1 222.30 80.41" fill="none" stroke="#3572A5" stroke-width="14"/>
+  <path d="M 222.30 80.41 A 52.0 52.0 0 0 1 241.33 66.29" fill="none" stroke="#44a51c" stroke-width="14"/>
+  <path d="M 241.33 66.29 A 52.0 52.0 0 0 1 254.45 62.55" fill="none" stroke="#7355dd" stroke-width="14"/>
+  <path d="M 254.45 62.55 A 52.0 52.0 0 0 1 262.00 62.00" fill="none" stroke="#DA5B0B" stroke-width="14"/>
 </svg>
